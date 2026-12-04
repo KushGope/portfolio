@@ -2,42 +2,47 @@ const projects = [
   {
     id: 1,
     number: "01",
-    title: "Creative Portfolio",
-    description: "A minimal portfolio with smooth animations and interactions.",
-    tags: ["Next.js", "Motion"],
-    category: "Featured",
+    title: "404: Boring Ideas Not Found",
+    description:
+      "Bello! My digital corner of the internet. A little code, smooth animations, and enough personality to pass the vibe check.",
+    tags: ["Next.js", "Framer Motion"],
+    category: "Main Character Arc",
   },
   {
     id: 2,
     number: "02",
-    title: "E-commerce Platform",
-    description: "A modern shopping experience with a clean interface.",
-    tags: ["React", "Tailwind"],
-    category: "Featured",
+    title: "Cha-Ching! The Loot Arc",
+    description:
+      "A shopping experience smoother than an anime opening, where every click brings you closer to your next treasure.",
+    tags: ["React", "Tailwind CSS"],
+    category: "Money Heist",
   },
   {
     id: 3,
     number: "03",
-    title: "Dashboard UI",
-    description: "An intuitive dashboard with beautiful data visualization.",
-    tags: ["Next.js", "Charts"],
-    category: "Dashboard",
+    title: "Domain Expansion: Analytics",
+    description:
+      "Turning chaotic numbers into pretty visuals. Because even data deserves its own main character moment.",
+    tags: ["Next.js", "Data Visualization"],
+    category: "Special Grade",
   },
   {
     id: 4,
     number: "04",
-    title: "Agency Website",
-    description: "A bold digital experience for a creative agency.",
+    title: "The Agency Awakens",
+    description:
+      "A bold digital playground where creativity goes Plus Ultra and ordinary pixels become extraordinary experiences.",
     tags: ["React", "Framer Motion"],
-    category: "Website",
+    category: "Beyond Plus Ultra",
   },
   {
     id: 5,
     number: "05",
-    title: "SaaS Platform",
-    description: "A scalable product experience with modern UI components.",
+    title: "One Platform to Rule Them All",
+    description:
+      "A scalable SaaS experience built for the long game. Clean architecture, reusable components, and zero filler arcs.",
     tags: ["Next.js", "TypeScript"],
-    category: "Product",
+    category: "Endgame",
   },
 ];
 

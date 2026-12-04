@@ -35,7 +35,7 @@ export default function ProjectCard({
       className="h-full"
     >
       <GlassCard
-        className={`flex h-full min-w-[680px] min-h-[480px] flex-col justify-between p-6 ${className}`}
+        className={`flex h-full min-h-[360px] flex-col justify-between p-6 ${className}`}
       >
         {/* Project Information */}
         <div>
