@@ -1,0 +1,76 @@
+/* @theme { */
+/* Brand Colors */
+/* --color-minion-yellow: #f4e34c;
+  --color-minion-blue: #1b6797;
+  --color-minion-black: #020406;
+  --color-minion-white: #edebf1; */
+
+/* Background */
+/* --color-background: #edebf1;
+  --color-foreground: #020406; */
+
+/* Semantic Colors */
+/* --color-primary: #1b6797;
+  --color-secondary: #f4e34c;
+  --color-accent: #f4e34c;
+  --color-muted: #e2e0e8;
+  --color-border: #d4d6df; */
+
+/* Surface */
+/* --color-card: #ffffff;
+  --color-overlay: rgb(2 4 6 / 20%);
+} */
+
+/* @layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+} */
+
+@theme {
+  /* Brand Colors */
+  --color-brand-blue: #0a75bc;
+  --color-brand-yellow: #fce029;
+  --color-brand-dark: #231f20;
+
+  /* Supporting Colors */
+  --color-brand-brown: #a87a51;
+  --color-brand-gray: #949699;
+  --color-brand-white: #ffffff;
+
+  /* Original Minion Palette */
+  --color-minion-yellow: #f4e34c;
+  --color-minion-blue: #1b6797;
+  --color-minion-black: #020406;
+  --color-minion-white: #edebf1;
+
+  /* Background */
+  --color-background: #ffffff;
+  --color-foreground: #231f20;
+
+  /* Semantic Colors */
+  --color-primary: #0a75bc;
+  --color-secondary: #fce029;
+  --color-accent: #a87a51;
+  --color-muted: #f3f4f5;
+  --color-border: #e2e3e5;
+
+  /* Surface */
+  --color-card: #ffffff;
+  --color-card-foreground: #231f20;
+
+  /* Text */
+  --color-text-primary: #231f20;
+  --color-text-secondary: #949699;
+
+  /* Overlay */
+  --color-overlay: rgb(35 31 32 / 20%);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
