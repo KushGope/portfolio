@@ -5,13 +5,14 @@ export const BRAND_CONFIG = {
 };
 
 export const NAV_ITEMS = [
-  { id: "home", label: "Home", href: "#home" },
   { id: "about", label: "About", href: "#about" },
   { id: "projects", label: "Projects", href: "#projects" },
+  { id: "jobs", label: "Jobs", href: "#jobs" },
+  { id: "stuffs", label: "Stuffs", href: "#stuffs" },
   { id: "contact", label: "Contact", href: "#contact" },
 ];
 
 export const CTA_CONFIG = {
-  label: "Let's Talk",
+  label: "Connect",
   href: "#contact",
 };

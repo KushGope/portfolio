@@ -9,20 +9,20 @@ export const FOOTER_NAV_ITEMS = [
   { id: "home", label: "Home", href: "#home" },
   { id: "about", label: "About", href: "#about" },
   { id: "projects", label: "Projects", href: "#projects" },
-  { id: "contact", label: "Contact", href: "#contact" },
 ];
 
 export const FOOTER_SOCIAL_LINKS = [
   {
     id: "github",
     label: "GitHub",
-    href: "https://github.com/",
+    href: "https://github.com/KushGope",
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "https://linkedin.com/",
+    href: "https://www.linkedin.com/in/kushgope",
   },
+  { id: "contact", label: "Contact", href: "#contact" },
 ];
 
 export const FOOTER_CTA_CONFIG = {

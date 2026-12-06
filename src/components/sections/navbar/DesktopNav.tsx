@@ -27,9 +27,9 @@ export default function DesktopNav({
   return (
     <nav
       aria-label="Primary Navigation"
-      className="hidden md:flex items-center gap-1 lg:gap-2"
+      className="hidden md:flex items-center gap-2 lg:gap-3"
     >
-      <ul className="flex items-center gap-1 lg:gap-1.5">
+      <ul className="flex items-center gap-0.5 lg:gap-1">
         {navItems.map((item) => {
           const isActive = activeSection === item.id;
           return (
@@ -38,11 +38,20 @@ export default function DesktopNav({
                 href={item.href}
                 onClick={(e) => onNavigate(e, item.href, item.id)}
                 aria-current={isActive ? "page" : undefined}
-                className={`px-3 py-1.5 text-sm font-medium rounded-xl no-underline hover:no-underline focus:no-underline transition-colors duration-200 [text-shadow:0_1px_2px_rgba(0,0,0,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow ${
-                  isActive
-                    ? "text-brand-yellow bg-white/10"
-                    : "text-brand-white/90 hover:text-brand-white hover:bg-white/10"
-                }`}
+                className={`
+                  inline-flex items-center justify-center
+                  rounded-lg
+                  px-2.5 py-2 lg:px-3
+                  text-xs lg:text-sm font-medium
+                  whitespace-nowrap
+                  no-underline
+                  focus:outline-none 
+                  focus-visible:ring-2 focus-visible:ring-brand-yellow 
+                  ${
+                    isActive
+                      ? "text-brand-yellow bg-white/10"
+                      : "text-brand-white/90 hover:text-brand-white hover:bg-white/10"
+                  }`}
               >
                 {item.label}
               </Link>
@@ -51,7 +60,7 @@ export default function DesktopNav({
         })}
       </ul>
 
-      <div className="ml-2 pl-2.5 border-l border-white/15">
+      <div className="ml-1 border-l border-white/15 pl-3">
         <Button
           href={ctaHref}
           onClick={(e) => onNavigate(e, ctaHref)}

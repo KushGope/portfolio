@@ -42,15 +42,24 @@ export default function Navbar({
   });
 
   return (
-    <div className="fixed top-4 inset-x-0 z-50 flex justify-center px-4 pointer-events-none">
+    <div className="pointer-events-none fixed inset-x-0 top-3 z-50 flex justify-center px-3 sm:top-4 sm:px-4">
       <header
-        className={`pointer-events-auto w-[92%] lg:w-[84%] max-w-5xl rounded-2xl transition-all duration-300 ${
+        className={`
+        pointer-events-auto
+        w-full sm:w-[92%] lg:w-[84%]
+        max-w-5xl
+        rounded-xl sm:rounded-2xl
+        border
+        transition-all duration-300
+        ${
           isScrolled
-            ? "bg-brand-dark/90 backdrop-blur-xl py-2.5 px-4 sm:px-6 shadow-2xl border border-white/15"
-            : "bg-brand-dark/75 backdrop-blur-lg py-3 px-4 sm:px-6 shadow-xl border border-white/10"
-        } ${className}`}
+            ? "bg-brand-dark/90 backdrop-blur-xl py-2 px-3 sm:py-2.5 sm:px-6 shadow-2xl border-white/15"
+            : "bg-brand-dark/75 backdrop-blur-lg py-2.5 px-3 sm:py-3 sm:px-6 shadow-xl border-white/10"
+        }
+        ${className}
+      `}
       >
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           <BrandLogo
             brandName={brandName}
             homeHref={BRAND_CONFIG.homeHref}
@@ -78,7 +87,7 @@ export default function Navbar({
                 ? "Close navigation menu"
                 : "Open navigation menu"
             }
-            className="md:hidden p-2"
+            className="shrink-0 p-1.5 sm:p-2 md:hidden"
           >
             <MenuToggleIcon isOpen={isMobileMenuOpen} />
           </Button>

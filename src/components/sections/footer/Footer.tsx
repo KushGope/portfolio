@@ -18,9 +18,9 @@ export default function Footer() {
 
   return (
     <footer className="relative border-t border-white/10 bg-brand-dark text-brand-white">
-      <div className="mx-auto w-[92%] max-w-5xl px-2 py-12 sm:py-16">
+      <div className="mx-auto w-[92%] max-w-5xl px-2 py-10 sm:py-16">
         {/* Main Footer */}
-        <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           {/* Brand */}
           <div className="max-w-xs">
             <a
@@ -31,56 +31,58 @@ export default function Footer() {
               <span className="text-brand-yellow">.</span>
             </a>
 
-            <p className="mt-4 text-sm leading-7 text-brand-gray">
+            <p className="mt-3 text-sm leading-7 text-brand-gray">
               {FOOTER_BRAND_CONFIG.description}
             </p>
           </div>
 
-          {/* Navigation */}
-          <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-yellow">
-              Explore
-            </h3>
+          <div className="grid grid-cols-2 gap-8 md:gap-12">
+            {/* Navigation */}
+            <div>
+              <h3 className="mb-3 text-sm font-semibold uppercase tracking-widest text-brand-yellow">
+                Explore
+              </h3>
 
-            <ul className="space-y-3">
-              {FOOTER_NAV_ITEMS.map((link) => (
-                <li key={link.id}>
-                  <a
-                    href={link.href}
-                    className="text-sm text-brand-gray transition-colors hover:text-brand-yellow"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+              <ul className="space-y-2">
+                {FOOTER_NAV_ITEMS.map((link) => (
+                  <li key={link.id}>
+                    <a
+                      href={link.href}
+                      className="text-sm text-brand-gray transition-colors hover:text-brand-yellow"
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-          {/* Socials */}
-          <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-widest text-brand-yellow">
-              Connect
-            </h3>
+            {/* Socials */}
+            <div>
+              <h3 className="mb-3 text-sm font-semibold uppercase tracking-widest text-brand-yellow">
+                Connect
+              </h3>
 
-            <ul className="space-y-3">
-              {FOOTER_SOCIAL_LINKS.map((link) => (
-                <li key={link.id}>
-                  <a
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-brand-gray transition-colors hover:text-brand-yellow"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
+              <ul className="space-y-2">
+                {FOOTER_SOCIAL_LINKS.map((link) => (
+                  <li key={link.id}>
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-brand-gray transition-colors hover:text-brand-yellow"
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-4 border-t border-white/10 pt-5 sm:mt-12 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-brand-gray">
             © {FOOTER_COPYRIGHT_CONFIG.year} {FOOTER_COPYRIGHT_CONFIG.author}.{" "}
             {FOOTER_COPYRIGHT_CONFIG.text}

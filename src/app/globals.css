@@ -1,2 +1,14 @@
 @import "tailwindcss";
 @import "./theme.css";
+
+/* Hide scrollbar across the entire website */
+html,
+body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
